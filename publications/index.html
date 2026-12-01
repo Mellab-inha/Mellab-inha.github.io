@@ -29,7 +29,8 @@ group: publications
       {% for publication in year.items %}
       <article class="publication-card" id="{{ publication.pmid }}">
         <div class="publication-image">
-          <img src="{{ publication.image }}" alt="Key figure for {{ publication.citation | strip_html | strip_newlines | truncate: 100 }}">
+          {% assign default_image_alt = publication.citation | strip_html | strip_newlines | truncate: 100 | prepend: "Key figure for " %}
+          <img src="{{ publication.image }}" alt="{{ publication.image_alt | default: default_image_alt | escape }}">
         </div>
         <div class="publication-copy">
           <div class="publication-citation">{{ publication.citation | markdownify }}</div>
