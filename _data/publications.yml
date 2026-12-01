@@ -4,14 +4,14 @@
 
     A grooved single-microneedle electrode for low-impedance and motion-resilient surface electromyography
 
-    npj Flexible Electronics, 2026. doi: 10.1038/s41528-026-00671-0
+    npj Flexible Electronics 2026
 
-    [Article in Press PDF](/static/pdf/hwang2026_grooved_microneedle.pdf) · Figure 1 and PDF © The Author(s) 2026 · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+    [Figure 1](https://doi.org/10.1038/s41528-026-00671-0) and PDF © The Author(s) 2026 · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
   date: 2026
   image: '/static/img/pub/hwang2026_grooved_microneedle_fig1.jpg'
   image_alt: 'Fabrication process and microscopy of the grooved single-microneedle electrode'
   pmid:
-  pdf: 'https://doi.org/10.1038/s41528-026-00671-0'
+  pdf: '/static/pdf/hwang2026_grooved_microneedle.pdf'
 
 
 - citation: '**Chuljin Hwang**, **Ju Hyeon Kim**, **Hang Chan Jo**, **Dae Yu Kim**
