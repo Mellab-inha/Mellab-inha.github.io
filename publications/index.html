@@ -28,15 +28,18 @@ group: publications
     <div class="publication-list">
       {% for publication in year.items %}
       <article class="publication-card" id="{{ publication.pmid }}">
+        {% if publication.image and publication.image != empty %}
         <div class="publication-image">
           {% assign default_image_alt = publication.citation | strip_html | strip_newlines | truncate: 100 | prepend: "Key figure for " %}
           <img src="{{ publication.image }}" alt="{{ publication.image_alt | default: default_image_alt | escape }}">
         </div>
-        <div class="publication-copy">
+        {% endif %}
+        <div class="publication-copy"{% unless publication.image and publication.image != empty %} style="grid-column: 1 / -1;"{% endunless %}>
           <div class="publication-citation">{{ publication.citation | markdownify }}</div>
           <div class="publication-actions">
-            {% if publication.pdf and publication.pdf != empty %}
-            <a class="button button-small" href="{{ publication.pdf }}">Full text <span aria-hidden="true">↗</span></a>
+            {% assign full_text_url = publication.pdf | default: publication.url %}
+            {% if full_text_url and full_text_url != empty %}
+            <a class="button button-small" href="{{ full_text_url }}">Full text <span aria-hidden="true">↗</span></a>
             {% endif %}
             {% if publication.pmid and publication.pmid != empty %}
             <a class="text-link" href="https://pubmed.ncbi.nlm.nih.gov/{{ publication.pmid }}/">PubMed {{ publication.pmid }}</a>
