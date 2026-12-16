@@ -6,8 +6,10 @@
 
     Advanced Healthcare Materials e72139, 2026
   date: 2026
+  image: '/static/img/pub/hwang2026_uric_acid_microneedle_fig1.jpg'
+  image_alt: 'Comparison of coating and electrochemical response across three microneedle electrode geometries'
   pmid: 43189037
-  url: 'https://doi.org/10.1002/adhm.72139'
+  pdf: '/static/pdf/hwang2026_uric_acid_microneedle.pdf'
 
 
 - citation: |-
